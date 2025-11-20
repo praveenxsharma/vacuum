@@ -1,0 +1,29 @@
+> Allwinner A33 SoC -- running TinaLinux
+> GD32F103 microcontroller -- For motor and sensors management
+
+
+working :
+> raspberry pi joystick interface
+> python scripts to interface device in computer
+> simple PCB connectors to interface sensors
+> device required to create a folder in root dir ( to prevent for shutting down )
+
+
+
+
+Imp disclosures:
+> adb was wide open 
+> adb was running a version of linux
+> device shuts down within seconds of booting up
+> logs , configs , and unencrypted wifi creds were sent to manufacturer's servers
+> device was running google cartographer ( used for autonomous mapping and robotics )
+> device was using high end software to map the user's home
+
+
+
+Root cause :
+> inside the /etc/init.d/ dir , one script was modified to prevent launching of application 
+> user found this script change through logs 
+> this cmd ceased the working of vacuum
+> someone/something was launching this cmd remotely
+> 
